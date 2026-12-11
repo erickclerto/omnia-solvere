@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omnia Solvere | Desenvolvimento de sistemas e soluções digitais</title>
+<meta name="description" content="A Omnia Solvere desenvolve sites, catálogos digitais, sistemas personalizados e automações sob medida para empresas e empreendedores. Tecnologia que transforma ideias em soluções.">
+<meta name="theme-color" content="#07111F">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOjczY2IxOTI5LTNlNWMtNDU2ZC04ZTVlLTVhNjU0OGRjZjFmNgAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoR9lp6j3dIwpCkzPcybJUWAAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6MmNlNmVlZTctNWMzZS00MWYyLWIxZjMtODM0ZGQ3MzRhZWE0bHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaGkIWxJEuOytmlin/iY/3VoAAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYILX5MGfUqghdi9kNSY/0/1DRTM/CQYG+yrEelhZrfpcVpGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2ihD1A5xMh6i0QSCtogPIImAAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFggDo1HjILfjXWNNYWW37xP/nkdSA5CVUKLjbDPM93YSGZkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTo3M2NiMTkyOS0zZTVjLTQ1NmQtOGU1ZS01YTY1NDhkY2YxZjYvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDozZjU4NzYyYS1iYTIxLTRhZDEtYTNkZS02ODZjZjAwNTk2MWFyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtfkwZ9SqCF2L2Q1Jj/T/UNFMz8JBgb7KsR6WFmt+lxWiY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYIBe75Pt+OQhaRIOOnW3szVtr002tT6CLx1pO+m4RnSAuomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYIO+efYBbj+PwmnFmx2Qsb8ZEDog1qV7h2wXY/NMX07+rdGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2WEBk/uhIxv2uZSS5FLsA3dzhhK8G9Dpqi1372mP1hdCqmk2xiOoDhT/XvtGUnZamJtCODxbaptUuDACDf9yadQwwaKdPFQAAA7lJREFUeJztlEtslFUUx//n3jvzzTevTh9Dx755aKGdllYNOkQjIkZNkJhCS4HEhSYuTFywMQ0LV8a4cC1b05W6kBjlIam4qa2CLbQiFnk4U/ugr+l0+s37++5xQW0s+y5IejZn9//l/M69h4zyRmxmiU1N3wJsAbYAAAC11kmCiCCFkI6dAQgMhotgA2DykHIxAwQwsXDBsVHMGcGwf1dHJBr1me7k/btTYyOF5AykABxyrLXgtVNBgkgwA2xHo+3dXYd3NG23soU79+Kjozeuj42vpFZYuEACQiFvmWVV/ud7fC/3RHbXuBMj6dFrmQfLGauYio/n5m6xdJGd3jABkWBm0zD6PuzrPfamEEJrEsq7p2WpsXFXXV3D0C9Diclp22EqLIeaD+r9ZxaiO/PZ2bmP3rdGRjWVcfluVLbIbW3C+Ybmhtfdq3VZpsfoPX78z4nbsQOfp1asYDCwp/mp2HMxf7AibWUNw+sPlmVWZgNPv2ttP22ZPjn2k3XujE6nZDCgKAVxyw61Oi1HdH2ra+AUCosbFBGJlraOuQdLi/MJAP8tXwNoatpZU7djMj65lEm6m99b9h4tVVSo3DlxqQ82k9tgbYOJ2IYu2Ec+dV45oc6+I29fwf+CYAZCiZnM/MyCUoqEIiFIKKlMocx4PD48+OOqk8OTHyzmYyXDq5JfyvOniRW5DHYcMAHE0gDccuisDBfd1eXrYtYAOQok80/AW27bNpOLIRnC0dAMASAYToa6Uslq7QvK5a/9Vz+pjjRA51DKSykFAcTQGkIik6m3l7zTdx4F2KqWI2/p2mMA4OShGdqBU4Sj7crmUuVrdpJgBmXmQuD3z3yBcHvnvhMn3w6Hq3Rple0iQCQlOCc6XzDGfrbuja8D1nagKztKB76A1yemv5I3+pG1WPrZHYbHrwsO512IvKj0hIr3B8sjezuebY22PdPZXhUyBwYuf/f9xURiCmSb2xpCL3UtXuwvZVehixsATMI49TEdPZmeBCaA6X9o4aaYvsLzN7UOUEVUFv+SyUFIH7hQV1vX09376qFD9XWRmmr/0mJqcHj019+uj03c/2NkKL26QsJgndsIkEEXir6D3emG/aXpLOLjmLqKjKWNsHCbMn+XinMQXoBBBLsolYrF9h1+4/WOvS1+n//vydlvz/9w+dKFdDpJ0mStwYWNilxh0iWUUmCTpcksoExSknSWSvOAgnA/fLUPvz2YoXMAlDvg8bgzlsW6AICEh1mD8KiizavH/1xvAbYAjwHgX740oyy7fArKAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Omnia Solvere | Resolver tudo.">
+<meta property="og:description" content="Tecnologia que transforma ideias em soluções.">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Omnia Solvere","slogan":"Resolver tudo.","description":"Desenvolvimento de sistemas e soluções tecnológicas personalizadas.","telephone":"+55 85 98184-8437","logo":"assets/logo-mark.png"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></symbol>
+  <symbol id="i-cat" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></symbol>
+  <symbol id="i-sys" viewBox="0 0 24 24"><path d="M12 3 3.5 7.5v9L12 21l8.5-4.5v-9zM3.5 7.5 12 12l8.5-4.5M12 12v9"/></symbol>
+  <symbol id="i-auto" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8zM9 9c0 3 3 6 6 6l1-1.5-2-1-1 .7c-.8-.4-1.6-1.2-2-2l.7-1-1-2z"/></symbol>
+</svg>
+
+<header class="hdr" id="topo">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#inicio" aria-label="Omnia Solvere, ir ao início">
+      <span class="logo" role="img" aria-label="Logotipo Omnia Solvere"></span><span>Omnia Solvere</span>
+    </a>
+    <nav id="menu" class="nav" aria-label="Principal">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn-p nav-cta" href="#contato">Solicitar um projeto</a>
+    </nav>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1>Tecnologia que transforma ideias em soluções.</h1>
+      <p class="lead">Desenvolvemos soluções digitais sob medida para impulsionar negócios, simplificar processos e transformar desafios em oportunidades.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#contato">Solicitar um projeto</a>
+        <a class="btn btn-g" href="#servicos">Conheça nossos serviços</a>
+      </div>
+    </div>
+    <div class="hero-vis" aria-hidden="true">
+      <div class="scene">
+        <div class="code"><span class="dots"><i></i><i></i><i></i></span>
+<pre><b>ideia</b> = ouvir(<q>cliente</q>)
+<b>sistema</b> = criar(ideia)
+publicar(sistema)  <s>// resolvido</s></pre></div>
+        <div class="ui"><span class="ui-bar"></span><span class="ui-bar s"></span><div class="ui-row"><i></i><i></i><i></i></div></div>
+      </div>
+      <!-- Foto: coloque assets/hero.jpg (horizontal, ambiente de desenvolvimento, luz azul fria). Para usar foto, adicione aqui: <img class="hero-photo" src="assets/hero.jpg" alt="..." width="900" height="640"> (o CSS .hero-photo já está pronto). -->
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <h2>Soluções completas para o seu negócio.</h2>
+    <div class="grid">
+      <article class="card"><svg class="ic"><use href="#i-web"/></svg><h3>Sites profissionais</h3><p>Sites institucionais modernos e páginas profissionais para empresas, com experiências digitais responsivas.</p><a href="#contato" data-tipo="Site profissional">Solicitar orçamento</a></article>
+      <article class="card"><svg class="ic"><use href="#i-cat"/></svg><h3>Catálogos digitais</h3><p>Apresentação organizada e intuitiva de produtos e serviços, para divulgar com facilidade.</p><a href="#contato" data-tipo="Catálogo digital">Solicitar orçamento</a></article>
+      <article class="card"><svg class="ic"><use href="#i-sys"/></svg><h3>Sistemas personalizados</h3><p>Sistemas desenvolvidos conforme a sua necessidade para organizar informações e otimizar operações.</p><a href="#contato" data-tipo="Sistema personalizado">Solicitar orçamento</a></article>
+      <article class="card"><svg class="ic"><use href="#i-auto"/></svg><h3>Automações</h3><p>Automatização de tarefas repetitivas, otimização de processos e integração de ferramentas.</p><a href="#contato" data-tipo="Automação">Solicitar orçamento</a></article>
+      <article class="card"><svg class="ic"><use href="#i-sol"/></svg><h3>Soluções tecnológicas</h3><p>Desenvolvimento sob demanda, análise de necessidades e apoio na transformação digital.</p><a href="#contato" data-tipo="Outro">Solicitar orçamento</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="sobre">
+  <div class="wrap about">
+    <div>
+      <h2>Mais do que desenvolver sistemas, resolvemos problemas.</h2>
+      <p>A Omnia Solvere nasceu com o propósito de aproximar a tecnologia das necessidades reais das pessoas e empresas. Acreditamos que cada desafio pode se transformar em uma oportunidade de inovação.</p>
+      <p>Trabalhamos com soluções personalizadas, buscando unir eficiência, criatividade e tecnologia para entregar projetos que realmente façam sentido.</p>
+    </div>
+    <div class="code" aria-hidden="true">
+      <span class="dots"><i></i><i></i><i></i></span>
+<pre><b>problema</b> = entender(<q>necessidade</q>)
+<b>solucao</b> = planejar(problema)
+<b>projeto</b> = desenvolver(solucao)
+entregar(projeto)
+evoluir(projeto)  <s>// sempre</s></pre>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="processo">
+  <div class="wrap">
+    <h2>Nosso processo</h2>
+    <ol class="steps">
+      <li><h3>Entendimento</h3><p>Conhecemos a necessidade do cliente.</p></li>
+      <li><h3>Planejamento</h3><p>Definimos a melhor solução.</p></li>
+      <li><h3>Desenvolvimento</h3><p>Transformamos a ideia em realidade.</p></li>
+      <li><h3>Entrega</h3><p>Apresentamos a solução final.</p></li>
+      <li><h3>Evolução</h3><p>Melhorias e ajustes conforme a necessidade.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="projetos">
+  <div class="wrap">
+    <h2>Ideias transformadas em soluções.</h2>
+    <p class="sub">Estamos construindo nosso portfólio. Os projetos reais aparecerão aqui à medida que forem entregues.</p>
+    <!-- Para adicionar um projeto real: copie um bloco <article class="proj"> e troque título, tipo e descrição. Remova a classe "demo" e o selo "Projeto demonstrativo". -->
+    <div class="grid g3" id="portfolio">
+      <article class="proj demo"><span class="tag">Projeto demonstrativo</span><h3>Site institucional</h3><p>Espaço reservado para um site desenvolvido pela Omnia Solvere.</p></article>
+      <article class="proj demo"><span class="tag">Projeto demonstrativo</span><h3>Sistema personalizado</h3><p>Espaço reservado para um sistema sob medida.</p></article>
+      <article class="proj demo"><span class="tag">Projeto demonstrativo</span><h3>Catálogo digital</h3><p>Espaço reservado para um catálogo de produtos ou serviços.</p></article>
+      <article class="proj demo"><span class="tag">Projeto demonstrativo</span><h3>Automação</h3><p>Espaço reservado para uma automação de processos.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contato">
+  <div class="wrap contact">
+    <div>
+      <h2>Sua próxima ideia pode começar aqui.</h2>
+      <p>Conte para nós o que você precisa. Vamos entender seu desafio e encontrar uma solução tecnológica para ele.</p>
+      <p class="muted">Ao enviar, você continua a conversa pelo WhatsApp com a mensagem já preenchida.</p>
+    </div>
+    <form id="form" novalidate>
+      <label>Nome<input name="nome" autocomplete="name" required><small class="err" aria-live="polite"></small></label>
+      <label>Empresa (opcional)<input name="empresa" autocomplete="organization"></label>
+      <label>E-mail ou contato<input name="contato" autocomplete="email" required><small class="err" aria-live="polite"></small></label>
+      <label>Tipo de solução desejada
+        <select name="tipo" required>
+          <option value="">Selecione</option>
+          <option>Site profissional</option><option>Catálogo digital</option><option>Sistema personalizado</option><option>Automação</option><option>Outro</option>
+        </select><small class="err" aria-live="polite"></small></label>
+      <label>Descrição do projeto<textarea name="descricao" rows="4" required></textarea><small class="err" aria-live="polite"></small></label>
+      <button class="btn btn-p" type="submit"><svg class="ic sm"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="#inicio"><span class="logo" role="img" aria-label="Logotipo Omnia Solvere"></span><span>Omnia Solvere</span></a>
+      <p>Desenvolvimento de sistemas e soluções tecnológicas personalizadas para empresas e empreendedores.</p>
+    </div>
+    <nav aria-label="Navegação do rodapé"><h4>Navegação</h4><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre nós</a></nav>
+    <nav aria-label="Serviços"><h4>Serviços</h4><a href="#servicos">Sites profissionais</a><a href="#servicos">Catálogos digitais</a><a href="#servicos">Sistemas personalizados</a><a href="#servicos">Automações</a></nav>
+    <nav aria-label="Contato"><h4>Contato</h4><a href="#contato">Solicitar um projeto</a><a href="https://wa.me/5585981848437" target="_blank" rel="noopener">WhatsApp: +55 85 98184-8437</a></nav>
+  </div>
+  <div class="wrap ftr-end"><strong>Omnia Solvere — Resolver tudo. Sempre.</strong><span>© <span id="ano">2026</span> Omnia Solvere. Todos os direitos reservados.</span></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
