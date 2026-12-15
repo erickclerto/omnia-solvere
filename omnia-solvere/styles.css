@@ -74,11 +74,32 @@ em { color: var(--cyan); font-style: normal; }
 .card:hover { transform: translateY(-5px); border-color: var(--blue); }
 .card svg { width: 40px; height: 40px; fill: none; stroke: var(--cyan); margin-bottom: 1.5rem; }
 
+/* contact */
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+#form { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; background: var(--bg-secondary); padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border); }
+#form label { display: grid; gap: 0.5rem; }
+#form label:nth-child(2), #form label:nth-child(4), #form label:nth-child(5) { grid-column: span 2; }
+input, select, textarea { font: inherit; background: var(--navy); border: 1px solid var(--border); border-radius: 8px; padding: 0.8rem; color: var(--ice); }
+input:focus, select:focus, textarea:focus { border-color: var(--blue); outline: none; }
+#form button { grid-column: span 2; }
+
 /* footer */
 .ftr { background: var(--bg-secondary); border-top: 1px solid var(--border); padding: 4rem 0 2rem; }
 .ftr-in { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 3rem; }
+.ftr nav { display: flex; flex-direction: column; gap: 0.8rem; }
+.ftr h4 { margin: 0 0 1rem; font-size: 1.1rem; }
+.ftr-end { display: flex; justify-content: space-between; border-top: 1px solid var(--border); margin-top: 3rem; padding-top: 2rem; color: var(--silver); }
+
+.about-features { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+.feature-item { padding: 1.5rem; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); text-align: center; font-weight: 700; color: var(--blue); }
+
+.hero-tech-card { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; width: 280px; position: absolute; bottom: 10%; right: 5%; z-index: 10; }
+.hero-tech-card h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+.hero-tech-card p { font-size: 0.85rem; margin: 0; }
 
 @media(max-width: 980px) {
   .hero-in { grid-template-columns: 1fr; text-align: center; }
   .ftr-in { grid-template-columns: 1fr; }
+  .contact { grid-template-columns: 1fr; }
 }
+
